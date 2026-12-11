@@ -53,4 +53,3 @@ for category in $(printf '%s\n' "${!cat_count[@]}" | sort); do
   if (( i > 0 )); then flag="REVIEW"; else flag="CLEAR"; fi
   echo "-$category: $c transactions (\$$a approved, $i issues) [$flag]"
 done
-CARD_NUMBER=4111-2222-3333-4444
