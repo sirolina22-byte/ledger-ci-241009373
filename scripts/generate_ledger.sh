@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
 LEDGER_DIR="${1:-batches}"
 MAINTAINER_ID="241009373"
