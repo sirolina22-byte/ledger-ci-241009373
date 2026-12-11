@@ -8,6 +8,7 @@ if [[ ! -d "$LEDGER_DIR" ]]; then
   echo "Error: directory $LEDGER_DIR not found" >&2
   exit 1
 fi
+if ! ls "$LEDGER_DIR"/*.csv > /dev/null 2>&1; then echo "Error: no CSV files in $LEDGER_DIR" >&2; exit 1; fi
 
 total=0
 approved_volume=0
